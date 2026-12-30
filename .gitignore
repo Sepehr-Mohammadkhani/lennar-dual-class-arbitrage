@@ -1,0 +1,5 @@
+# Prices are downloaded by prices.py, not redistributed
+data/closing_prices.csv
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
