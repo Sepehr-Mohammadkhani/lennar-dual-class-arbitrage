@@ -65,4 +65,4 @@ Dividend data: compiled by the team from public dividend records. Amounts and ex
 
 ## Credits
 
-This is a joint project by [Cheuk Yan Fung (Pi)](https://github.com/pi31415pi), [Seyed Abdolhamid Banihashemi](https://github.com/sabani1998) and [Sepehr Mohammadkhani](https://github.com/SeperMan-late). The [original repository](https://github.com/sabani1998/dual_class_share_arbitrage) is on Abdolhamid's account. This one holds a reworked version of the code, and its results replace our earlier ones.
+This is a joint project by [Cheuk Yan Fung (Pi)](https://github.com/pi31415pi), [Seyed Abdolhamid Banihashemi](https://github.com/sabani1998) and [Sepehr Mohammadkhani](https://github.com/Sepehr-Mohammadkhani). The [original repository](https://github.com/sabani1998/dual_class_share_arbitrage) is on Abdolhamid's account. This one holds a reworked version of the code, and its results replace our earlier ones.
